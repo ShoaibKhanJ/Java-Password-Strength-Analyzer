@@ -37,7 +37,7 @@ class PasswordAnalyzer
             score += 20;    
         }
 
-        if (score >= 80)
+        if (score > 80)
         {
             System.out.println("Password Strength: Strong");    
         }
