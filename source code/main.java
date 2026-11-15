@@ -14,10 +14,17 @@ public class Main {
         System.out.print("Enter your password: ");
         String password = scanner.nextLine();
 
-        PasswordAnalyzer analyzer = new PasswordAnalyzer(password);
+        int length = password.length();
+        if(length >= 8){
+            PasswordAnalyzer analyzer = new PasswordAnalyzer(password);
 
-        analyzer.analyzePassword();
+            analyzer.analyzePassword();
 
-        scanner.close();
+            scanner.close();
+        }
+
+        else{
+            System.out.print("Note: Password must be longer than 8 charcters.");
+        }
     }
 }
