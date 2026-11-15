@@ -1,20 +1,23 @@
 
 import java.util.Scanner;
 
-public class Main
-{
-    public static void main(String[] args)
-    {
-        Scanner input = new Scanner(System.in);
+public class Main {
 
-        System.out.print("Enter your desired Password: ");
+    public static void main(String[] args) {
 
-        String password = input.nextLine();
+        Scanner scanner = new Scanner(System.in);
 
-        PasswordAnalyzer passwordAnalyzer = new PasswordAnalyzer(password);
+        System.out.println("================================");
+        System.out.println("       PASSWORD ANALYZER");
+        System.out.println("================================");
 
-        passwordAnalyzer.analyzePassword();
+        System.out.print("Enter your password: ");
+        String password = scanner.nextLine();
 
-        input.close();
+        PasswordAnalyzer analyzer = new PasswordAnalyzer(password);
+
+        analyzer.analyzePassword();
+
+        scanner.close();
     }
 }
