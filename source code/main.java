@@ -8,7 +8,7 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("================================");
-        System.out.println("       PASSWORD ANALYZER");
+        System.out.println("\tPASSWORD ANALYZER");
         System.out.println("================================");
 
         System.out.print("Enter your password: ");
