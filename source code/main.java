@@ -15,16 +15,19 @@ public class Main {
         String password = scanner.nextLine();
 
         int length = password.length();
-        if(length >= 8){
+
+        if (length >= 8) {
+
             PasswordAnalyzer analyzer = new PasswordAnalyzer(password);
 
             analyzer.analyzePassword();
 
-            scanner.close();
+        } else {
+
+            System.out.println("Note: Password must be at least 8 characters long.");
+
         }
 
-        else{
-            System.out.print("Note: Password must be longer than 8 charcters.");
-        }
+        scanner.close();
     }
 }
