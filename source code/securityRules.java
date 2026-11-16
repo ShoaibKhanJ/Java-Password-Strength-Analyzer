@@ -1,4 +1,4 @@
-public class securityRules{
+public class SecurityRules{
     private static final int Min_Length = 8;
     private static final int Recommended_Length = 10;
     public int length;

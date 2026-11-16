@@ -2,10 +2,12 @@ class PasswordAnalyzer
 {
     private String password;
     private int score;
+    private SecurityRules rules;
 
     public PasswordAnalyzer(String password)
     {
         this.password = password;
+        this.rules = new SecurityRules();
     }
 
     public void analyzePassword()
@@ -55,7 +57,7 @@ class PasswordAnalyzer
 
     private boolean checkLength()
     {
-        return password.length() >= 8;
+        return rules.checkLength(password) >= rules.getMinimumLength();
     }
 
 
