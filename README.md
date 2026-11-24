@@ -109,9 +109,7 @@ java -cp out Main
 
 ```text
 ========================================
-          SHOVY SECURITY SYSTEM
-========================================
-          PASSWORD ANALYZER v2.0
+          SR PASSWORD ANALYZER
 ========================================
 
   [1] Analyze Password
