@@ -84,7 +84,7 @@ The application also provides suggestions when a password does not meet a securi
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Java-Password-Strength-Analyzer.git
+git clone https://github.com/ShoaibKhanJ/Java-Password-Strength-Analyzer.git
 ```
 
 ### 2. Navigate to the Project
@@ -146,8 +146,3 @@ This project was developed to practice fundamental Java programming concepts:
 
 **Shoaib Khan (2k26/CSM/120)  | Abdul Rafiu (2k26/CSM/7)**
 
-Built as a hands-on Java and OOP learning project.
-
----
-
-⭐ If you find this project useful, consider giving the repository a star!
