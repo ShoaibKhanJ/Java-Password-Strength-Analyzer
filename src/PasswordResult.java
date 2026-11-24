@@ -27,7 +27,7 @@ public class PasswordResult{
         System.out.println("   PASSWORD STRENGTH ANALYZER   ");
         System.out.println("================================");
         System.out.println("");
-        System.out.println("Password Score : " + this.score + " / 6");
+        System.out.println("Password Score : " + this.score + " / 100");
         System.out.println("Strength : "+ this.strength);
         System.out.println("Suggestions");
         System.out.println(this.suggestions);
