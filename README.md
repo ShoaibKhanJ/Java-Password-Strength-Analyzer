@@ -1,8 +1,8 @@
 # 🔐 Java Password Strength Analyzer
 
-A console-based Password Strength Analyzer built using **Java** and Object-Oriented Programming (OOP) principles. It evaluates password strength based on length, uppercase letters, lowercase letters, digits, and special characters.
+A console based Password Strength Analyzer built using **Java** and Object-Oriented Programming (OOP) principles. It evaluates password strength based on length, uppercase letters, lowercase letters, digits, and special characters.
 
-## 🚀 Features
+## Features
 
 - **Password Strength Analysis** – Evaluates password strength using a scoring system.
 - **Character Validation** – Checks uppercase, lowercase, digits, and special characters.
@@ -13,17 +13,8 @@ A console-based Password Strength Analyzer built using **Java** and Object-Orien
 - **Continuous Navigation** – Returns to the main menu after each operation.
 - **Exit Option** – Closes the application gracefully.
 
-## 🛠️ Technologies Used
 
-- Java
-- Java Scanner Class
-- Object-Oriented Programming (OOP)
-- Conditional Statements
-- Loops
-- String Handling
-- Character Class
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Java-Password-Strength-Analyzer/
@@ -39,7 +30,7 @@ Java-Password-Strength-Analyzer/
 └── README.md
 ```
 
-## 🧠 OOP Architecture
+## OOP Architecture
 
 The project is divided into four classes, each with a specific responsibility.
 
@@ -50,7 +41,7 @@ The project is divided into four classes, each with a specific responsibility.
 | `PasswordResult` | Stores and displays analysis results and suggestions. |
 | `SecurityRules` | Defines password length requirements. |
 
-## 📊 Password Scoring System
+## Password Scoring System
 
 The analyzer uses a 100-point scoring system.
 
@@ -105,7 +96,7 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
-## 🖥️ Application Menu
+## Application Menu
 
 ```text
 ========================================
@@ -123,21 +114,6 @@ java -cp out Main
 ```
 
 After completing an operation, the application waits for the user to press Enter before returning to the main menu.
-
-## 🎯 Learning Objectives
-
-This project was developed to practice fundamental Java programming concepts:
-
-- Classes and Objects
-- Constructors
-- Encapsulation
-- Object Composition
-- Methods and Method Calls
-- Conditional Statements
-- While and Do-While Loops
-- String Manipulation
-- Character Validation
-- Scanner Input Handling
 
 
 ## 👨‍💻 Developer
