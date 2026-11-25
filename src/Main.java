@@ -85,7 +85,7 @@ public class Main {
                     System.out.println("Application: SR Password Analyzer");
                     System.out.println("Version    : 2.0");
                     System.out.println("Language   : Java");
-                    System.out.println("Developer  : Shoaib Khan (2k26/CSM/120)\t Abdul Rafiu (2k26/CSM/120)");
+                    System.out.println("Developer  : Shoaib Khan (2k26/CSM/120)\t Abdul Rafiu (2k26/CSM/7)");
                     break;
 
                 case 0:
