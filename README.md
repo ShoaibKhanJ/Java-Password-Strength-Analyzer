@@ -25,8 +25,6 @@ Java-Password-Strength-Analyzer/
 │   ├── PasswordResult.java
 │   └── SecurityRules.java
 │
-├── FlowChart/
-│
 └── README.md
 ```
 
